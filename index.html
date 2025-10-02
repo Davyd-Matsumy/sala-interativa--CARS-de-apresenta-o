@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards para a amostra científica</title>
+
+  <!-- Fonte e Ícones -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ambiente Inclusivo e Neurodiversidade</h1>
+
+  <div class="cards-container">
+    <div class="card blue">
+      <i class="fa-solid fa-wheelchair"></i>
+      <h3>Acessibilidade</h3>
+      <p>Rampas, pisos táteis e sinalização inclusiva para todos os usuários.</p>
+    </div>
+    <div class="card yellow">
+      <i class="fa-solid fa-lightbulb"></i>
+      <h3>Iluminação</h3>
+      <p>Ambientes claros, confortáveis e adaptáveis às diferentes necessidades.</p>
+    </div>
+    <div class="card green">
+      <i class="fa-solid fa-chair"></i>
+      <h3>Mobiliário</h3>
+      <p>Mesas e cadeiras ajustáveis que promovem a inclusão no espaço.</p>
+    </div>
+    <div class="card purple">
+      <i class="fa-solid fa-brain"></i>
+      <h3>Diversidade Cognitiva</h3>
+      <p>Valorizando diferentes formas de pensar, aprender e interagir.</p>
+    </div>
+    <div class="card orange">
+      <i class="fa-solid fa-puzzle-piece"></i>
+      <h3>Inclusão Escolar</h3>
+      <p>Estratégias pedagógicas adaptadas para oportunidades iguais.</p>
+    </div>
+    <div class="card pink">
+      <i class="fa-solid fa-hands-helping"></i>
+      <h3>Apoio e Convivência</h3>
+      <p>Ambientes colaborativos que incentivam respeito e autonomia.</p>
+    </div>
+  </div>
+
+  <script>
+    const cards = document.querySelectorAll('.card');
+    function revealCards() {
+      cards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 50) {
+          card.classList.add('visible');
+        }
+      });
+    }
+    window.addEventListener('scroll', revealCards);
+    window.addEventListener('load', revealCards);
+  </script>
+</body>
+</html>
